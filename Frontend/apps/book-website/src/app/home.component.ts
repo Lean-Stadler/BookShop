@@ -23,7 +23,7 @@ import { RouterLink } from '@angular/router';
       </span>
 
       <div class="content">
-        <p class="eyebrow">Eine neue Young-Adult-Fantasy-Reihe</p>
+        <p class="eyebrow">Eine neue Fantasy-Reihe für Jugendliche ab 13 Jahren </p>
 
         <div class="book" aria-label="Buchcover-Platzhalter">
           <strong>Book<br />Shop</strong>
@@ -31,10 +31,10 @@ import { RouterLink } from '@angular/router';
           <small>BAND 01</small>
         </div>
 
-        <h1>Nicht jeden <br />musst du allein überwinden.</h1>
+        <h1>Nicht jeden Schatten <br />musst du allein überwinden.</h1>
 
         <p class="description">
-          Geheimnisse. Neue Freundschaften. Eine Reise, die alles verändert.
+          Veröffentlichunng 2027
         </p>
 
         <a routerLink="/buecher" class="button">
@@ -42,7 +42,7 @@ import { RouterLink } from '@angular/router';
         </a>
 
         <p class="status">
-          Band 1 entsteht gerade · Veröffentlichung noch offen
+          Band 1 In Bearbeitung
         </p>
       </div>
     </main>

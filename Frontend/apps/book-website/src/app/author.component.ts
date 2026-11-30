@@ -38,10 +38,7 @@ import { RouterLink } from '@angular/router';
     <br> Was mir ebenfalls viel Mühe bereitet hat, ist das Formulieren und das Wechseln zwischen unterschiedlichen Synonymen und Textstellungen. Teils musste ich sogar künstliche Intelligenz nach Synonymen oder Hilfestellungen fragen, was mich etwas enttäuschte.<br>
 
   </p>
-  <h3>Band 1</h3>
-  <p>
-    Der erste Band stellt gleich viele Emotionen auf die Probe. Elyas abneigliche Art, seine unausstehlichen Agressionen und Verluste 
-  </p>
+  
   <p>
     Aktuell bereite ich die Veröffentlichung von Band 1 vor.
     Ein Erscheinungstermin steht noch nicht fest.

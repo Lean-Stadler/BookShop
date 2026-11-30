@@ -19,13 +19,13 @@ import { RouterLink } from '@angular/router';
        <div class="cover" aria-label="Buchcover-Platzhalter für Band 1">
   <strong>Band 1</strong>
   <span>Cover folgt</span>
-  <small>Young-Adult-Fantasy</small>
+  <small>Fantasy, Psycho</small>
 </div>
 
         <div class="info">
           <span class="badge">In Arbeit</span>
-          <h2>Band 1</h2>
-          <p class="subtitle">Band 1 · Young-Adult-Fantasy</p>
+          <h2>Die Erste Begegnung</h2>
+          <p class="subtitle">Elyas</p>
 
           <p>
             
@@ -38,13 +38,13 @@ import { RouterLink } from '@angular/router';
           <p>
             Mache ich Fehler? <br> Ja, mache ich. <br>
             Aber trotzdem darf er nicht entscheiden, wie ich dafür zu bezahlen habe. <br>
-
+            Er taucht auf, wann es ihm passt. Spricht mit mir, als würde er mich besser kennen als ich mich selbst. <br>
+            Doch habe ich das verdient? Was genau ist sein Ziel? Ich muss ihn loswerden, bevor ich mich selbst verliere.
           </p>
 
-          <p>
-            Doch währenddessen ist der Schatten bei vollem Bewusstsein, und wird
-            es ihnen nicht so leicht machen, wie gedacht.
-          </p>
+          <h4>
+            Eine neue Fantasy-Reihe von Lean Stadler
+          </h4>
 
           <p class="notice">
             Ein Veröffentlichungstermin steht noch nicht fest.
