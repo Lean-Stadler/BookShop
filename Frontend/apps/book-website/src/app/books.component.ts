@@ -7,7 +7,7 @@ import { RouterLink } from '@angular/router';
   imports: [RouterLink],
   template: `
     <header>
-      <a routerLink="/" class="brand">RISE OF THE SHADOWS</a>
+      <a routerLink="/" class="brand">BOOKSHOP</a>
       <a routerLink="/">← Startseite</a>
     </header>
 
@@ -16,27 +16,34 @@ import { RouterLink } from '@angular/router';
       <h1>Der Anfang einer neuen Geschichte.</h1>
 
       <article class="book-detail">
-        <div class="cover" aria-label="Buchcover-Platzhalter">
-          <strong>RISE OF<br />THE SHADOWS</strong>
-          <span>Cover folgt</span>
-          <small>BAND 01</small>
-        </div>
+       <div class="cover" aria-label="Buchcover-Platzhalter für Band 1">
+  <strong>Band 1</strong>
+  <span>Cover folgt</span>
+  <small>Young-Adult-Fantasy</small>
+</div>
 
         <div class="info">
           <span class="badge">In Arbeit</span>
-          <h2>Rise of the Shadows</h2>
+          <h2>Band 1</h2>
           <p class="subtitle">Band 1 · Young-Adult-Fantasy</p>
 
           <p>
-            Elyas’ Leben verändert sich, als geheimnisvolle Schatten,
-            schwierige Freundschaften und unerwartete Herausforderungen
-            seinen Alltag auf den Kopf stellen.
+            
           </p>
 
           <p>
-            Mit Isabella, Kai und Julia begegnet er Menschen, die Teil
-            seiner Reise werden. Eine Geschichte über Veränderung,
-            Freundschaft und den Mut, neue Wege zu gehen.
+            Ich wurde sechzehn. Seit dann hat es begonnen. Seit dann wird mein Leben von einem Wesen kontrolliert, was andere um mich kaum wahrnehmen können.
+          </p>
+
+          <p>
+            Mache ich Fehler? <br> Ja, mache ich. <br>
+            Aber trotzdem darf er nicht entscheiden, wie ich dafür zu bezahlen habe. <br>
+
+          </p>
+
+          <p>
+            Doch währenddessen ist der Schatten bei vollem Bewusstsein, und wird
+            es ihnen nicht so leicht machen, wie gedacht.
           </p>
 
           <p class="notice">
@@ -45,7 +52,7 @@ import { RouterLink } from '@angular/router';
           </p>
 
           <div class="actions">
-            <button disabled>Noch nicht erhältlich</button>
+            <button disabled>Jetzt ab 18 Fr. vorbestellen!</button>
             <button class="outline" disabled>Leseprobe folgt</button>
           </div>
 

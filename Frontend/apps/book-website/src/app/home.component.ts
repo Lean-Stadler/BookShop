@@ -7,11 +7,14 @@ import { RouterLink } from '@angular/router';
   imports: [RouterLink],
   template: `
     <header class="header">
-      <a routerLink="/" class="brand">RISE OF THE SHADOWS</a>
+      <a routerLink="/" class="brand">BookShop</a>
 
       <nav aria-label="Hauptnavigation">
+        <a routerLink="/autor">Über den Autor</a>
         <a routerLink="/buecher">Die Bücher →</a>
-      </nav>
+        <a routerLink="/unterstuetzen">Unterstützen ♡</a>
+
+</nav>
     </header>
 
     <main class="hero">
@@ -23,12 +26,12 @@ import { RouterLink } from '@angular/router';
         <p class="eyebrow">Eine neue Young-Adult-Fantasy-Reihe</p>
 
         <div class="book" aria-label="Buchcover-Platzhalter">
-          <strong>RISE OF<br />THE SHADOWS</strong>
+          <strong>Book<br />Shop</strong>
           <span>Cover folgt</span>
           <small>BAND 01</small>
         </div>
 
-        <h1>Nicht jeden Schatten<br />musst du allein überwinden.</h1>
+        <h1>Nicht jeden <br />musst du allein überwinden.</h1>
 
         <p class="description">
           Geheimnisse. Neue Freundschaften. Eine Reise, die alles verändert.
